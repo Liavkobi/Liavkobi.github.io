@@ -1,0 +1,75 @@
+{
+  "expo": {
+    "name": "ראש ישראלי",
+    "slug": "rosh-israeli",
+    "scheme": "roshisraeli",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#1B1235",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.liavkobi.roshisraeli",
+      "buildNumber": "1",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleDisplayName": "ראש ישראלי",
+        "CFBundleName": "ראש ישראלי",
+        "CFBundleDevelopmentRegion": "he"
+      }
+    },
+    "android": {
+      "package": "com.liavkobi.roshisraeli",
+      "versionCode": 1,
+      "softwareKeyboardLayoutMode": "resize",
+      "adaptiveIcon": {
+        "backgroundColor": "#1B1235",
+        "foregroundImage": "./assets/icon.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-logo.png",
+          "imageWidth": 260,
+          "backgroundColor": "#1B1235"
+        }
+      ],
+      [
+        "expo-localization",
+        {
+          "supportsRTL": true,
+          "forcesRTL": true
+        }
+      ],
+      "expo-font",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": false,
+          "savePhotosPermission": "ראש ישראלי שומר בגלריה רק את תמונת התוצאה שבחרתם לשמור.",
+          "isAccessMediaLocationEnabled": false,
+          "granularPermissions": [
+            "photo"
+          ]
+        }
+      ],
+      "expo-iap"
+    ]
+  }
+}
