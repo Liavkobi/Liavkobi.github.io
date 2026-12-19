@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ראש ישראלי — כמה ישראלי הראש שלך?</title>
+<meta name="description" content="ראש ישראלי: משחק טריוויה ישראלי לאייפון. נחשו מה כולם חושבים, תצברו נקודות על התשובות הכי פופולריות ותנצחו בדו־קרב.">
+<meta property="og:title" content="ראש ישראלי — כמה ישראלי הראש שלך?">
+<meta property="og:description" content="נחשו את התשובות הכי ישראליות, נצחו בדו־קרב ושברו את השיא שלכם.">
+<meta property="og:image" content="https://liavkobi.github.io/rosh-israeli/img/logo.png">
+<meta property="og:locale" content="he_IL">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+  :root { --bg: #160C34; --bg2: #24124F; --panel: #2A1B55; --text: #F6F1FF; --soft: #CFC2FF; --gold: #FFD438; --gold2: #FF9F1C; --turq: #24D6C8; --edge: #6E4BC9; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; color: var(--text); background: var(--bg) radial-gradient(ellipse 120% 1400px at 50% 0, #4A22B8 0%, var(--bg2) 45%, var(--bg) 100%) no-repeat; font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "Heebo", "Arial Hebrew", Arial, sans-serif; }
+  a { color: var(--turq); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 18px; }
+  .hero { text-align: center; padding: 34px 0 10px; }
+  .hero img.logo { width: min(440px, 86vw); height: auto; filter: drop-shadow(0 10px 30px rgba(0,0,0,.45)); }
+  .hero h1 { font-size: clamp(26px, 5vw, 40px); margin: 10px 0 6px; color: var(--gold); text-shadow: 0 3px 0 #6A2C00; }
+  .hero p.lead { font-size: clamp(17px, 2.6vw, 21px); color: var(--soft); max-width: 640px; margin: 0 auto 18px; }
+  .badge { display: inline-flex; align-items: center; gap: 10px; padding: 14px 26px; border-radius: 999px; background: linear-gradient(180deg, #FFE98A, var(--gold) 45%, var(--gold2)); color: #2A0A5E; font-weight: 900; font-size: 19px; box-shadow: 0 6px 0 #A8580C, 0 14px 30px rgba(0,0,0,.35); }
+  .badge small { font-weight: 700; font-size: 14px; }
+  .shots { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 26px 6px 18px; justify-content: safe center; }
+  .shots figure { margin: 0; flex: 0 0 auto; scroll-snap-align: center; text-align: center; }
+  .shots img { width: 230px; height: auto; border-radius: 30px; border: 4px solid #3B2390; box-shadow: 0 18px 40px rgba(0,0,0,.5); display: block; }
+  .shots figcaption { color: var(--soft); font-size: 14px; margin-top: 8px; font-weight: 700; }
+  h2 { color: var(--gold); font-size: clamp(24px, 4vw, 32px); text-align: center; margin: 34px 0 6px; }
+  .sub { text-align: center; color: var(--soft); margin: 0 0 18px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+  .card { background: linear-gradient(180deg, #33206B, var(--panel)); border: 2px solid var(--edge); border-radius: 20px; padding: 18px; }
+  .card .ico { font-size: 30px; line-height: 1; }
+  .card h3 { margin: 8px 0 4px; color: var(--text); font-size: 19px; }
+  .card p { margin: 0; color: var(--soft); font-size: 15.5px; }
+  .how { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; counter-reset: s; }
+  .how div { background: rgba(255,255,255,.06); border-radius: 18px; padding: 16px; border: 1px solid rgba(255,212,56,.35); }
+  .how div::before { counter-increment: s; content: counter(s); display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--gold); color: #2A0A5E; font-weight: 900; margin-bottom: 6px; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: center; margin-top: 10px; }
+  .split img { width: 100%; max-width: 420px; height: auto; border-radius: 18px; box-shadow: 0 18px 40px rgba(0,0,0,.5); justify-self: center; }
+  @media (max-width: 720px) { .split { grid-template-columns: 1fr; } }
+  .note { font-size: 13.5px; color: var(--soft); text-align: center; margin-top: 26px; }
+  footer { margin-top: 40px; padding: 26px 0 40px; border-top: 1px solid rgba(207,194,255,.25); text-align: center; color: var(--soft); font-size: 15px; }
+  footer nav { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; margin-bottom: 8px; }
+  .mascot { width: 210px; height: auto; display: block; margin: 0 auto -10px; filter: drop-shadow(0 12px 24px rgba(0,0,0,.45)); }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <section class="hero">
+    <img class="logo" src="img/logo.png" alt="ראש ישראלי — כמה ישראלי הראש שלך?" width="720" height="498">
+    <h1>כמה ישראלי הראש שלך?</h1>
+    <p class="lead">משחק טריוויה ישראלי ומצחיק: נחשו מה כולם חושבים, מצאו את התשובות הכי פופולריות בלוח, ונצחו את היריב בדו־קרב של שלושה סיבובים.</p>
+    <span class="badge">🍏 בקרוב ב־App Store <small>· לאייפון · חינם</small></span>
+  </section>
+
+  <section class="shots" aria-label="צילומי מסך מהמשחק">
+    <figure><img src="img/home.jpg" alt="מסך הבית של ראש ישראלי" width="585" height="1266" loading="lazy"><figcaption>מסך הבית</figcaption></figure>
+    <figure><img src="img/duel.jpg" alt="לוח תשובות בדו־קרב" width="585" height="1266" loading="lazy"><figcaption>דו־קרב מול היריב</figcaption></figure>
+    <figure><img src="img/hint.jpg" alt="רמז שלוש אפשרויות" width="585" height="1266" loading="lazy"><figcaption>רמז: שלוש אפשרויות</figcaption></figure>
+    <figure><img src="img/shop.jpg" alt="החנות במשחק" width="585" height="1266" loading="lazy"><figcaption>החנות</figcaption></figure>
+  </section>
+
+  <h2>איך משחקים?</h2>
+  <p class="sub">פשוט להתחיל, קשה להפסיק</p>
+  <div class="how">
+    <div><strong>שאלה ישראלית</strong><br>"מה ישראלים מזמינים בפיתה?" — ולכל שאלה שש תשובות מדורגות.</div>
+    <div><strong>מקלידים תשובות</strong><br>כמה שיותר, לפני שנגמר הזמן. גם עם שגיאת הקלדה קטנה — המשחק מבין.</div>
+    <div><strong>צוברים נקודות</strong><br>התשובה הכי פופולרית שווה הכי הרבה. בסיבוב השני והשלישי הניקוד מוכפל.</div>
+    <div><strong>מנצחים</strong><br>מי שצבר יותר אחרי שלושה סיבובים — לוקח את הדו־קרב.</div>
+  </div>
+
+  <h2>מה מחכה לכם</h2>
+  <div class="grid">
+    <div class="card"><div class="ico">⚔️</div><h3>דו־קרב מול יריבים ממוחשבים</h3><p>מהמתחיל ועד האלוף — יריבים בכמה רמות קושי, ותמיד ברור שזה מחשב.</p></div>
+    <div class="card"><div class="ico">📅</div><h3>אתגר יומי</h3><p>חמש שאלות חדשות בכל יום, אותן שאלות לכולם. שמרו על הרצף ואספו פרסים.</p></div>
+    <div class="card"><div class="ico">💡</div><h3>עזרים חכמים</h3><p>רמז של שלוש אפשרויות, תוספת זמן וחשיפת תשובה — בדיוק כשצריך.</p></div>
+    <div class="card"><div class="ico">🏆</div><h3>דרגות והישגים</h3><p>מ"ישראלי מתחיל" ועד "מלך הישראלים": משימות יומיות ושבועיות, הישגים ותיבות פרסים.</p></div>
+    <div class="card"><div class="ico">🎨</div><h3>דמויות, מסגרות וזירות</h3><p>עשרות דמויות ישראליות, מסגרות מעוצבות וזירות כמו תל אביב בלילה וירושלים של זהב.</p></div>
+    <div class="card"><div class="ico">📲</div><h3>שתפו את הניצחון</h3><p>כרטיס תוצאה מעוצב לשיתוף בוואטסאפ ובסטורי — ותאתגרו את החברים.</p></div>
+  </div>
+
+  <div class="split">
+    <div>
+      <h2 style="text-align:start">מאות שאלות על החיים בישראל</h2>
+      <p>אוכל, חגים, צבא, משפחה, נסיעות, ילדות ונוסטלגיה, עבודה וקניות — שאלות שכל ישראלי מכיר, עם התשובות שכולם היו אומרים.</p>
+      <p>המשחק בעברית מלאה, מותאם לאייפון, ועם קמע שחוגג איתכם כל תשובה נכונה.</p>
+    </div>
+    <img src="img/share.jpg" alt="כרטיס תוצאה לשיתוף" loading="lazy">
+  </div>
+
+  <img class="mascot" src="img/mascot.png" alt="הקמע של ראש ישראלי" width="480" height="414" loading="lazy">
+  <p class="note">הדירוג והניקוד של התשובות הם הערכה עריכתית למשחק ולא תוצאות סקר. המשחק חינמי עם רכישות אופציונליות בתוך האפליקציה ופרסומות; אין בו הימורים או פרסים בכסף אמיתי.</p>
+</main>
+
+<footer>
+  <nav>
+    <a href="../rosh-israeli-support.html">תמיכה ויצירת קשר</a>
+    <a href="../rosh-israeli-privacy.html">מדיניות פרטיות</a>
+    <a href="mailto:Vertozdis@gmail.com">Vertozdis@gmail.com</a>
+  </nav>
+  © 2026 ראש ישראלי · Rosh Israeli
+</footer>
+</body>
+</html>
